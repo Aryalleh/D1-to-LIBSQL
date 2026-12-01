@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: 5989bad9-0b9e-4067-9fa2-c15e362cce1b]
 // End-to-end test: runs the Worker with a local D1 database via wrangler's
 // unstable_startWorker and talks to it with the official @libsql/client.
 import { createClient, type Client } from "@libsql/client";

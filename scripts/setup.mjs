@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: 5989bad9-0b9e-4067-9fa2-c15e362cce1b]
 // One-command setup: creates (or reuses) the D1 database, writes its id into
 // wrangler.jsonc, optionally applies a schema, deploys the Worker, sets the
 // AUTH_TOKEN secret and saves the connection details to .libsql.env.
